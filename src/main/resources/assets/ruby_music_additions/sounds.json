@@ -1,0 +1,2895 @@
+{
+  "entity.player.jump": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/jump/steve_jump"
+    ]
+  },
+  "entity.player.jump.first": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/jump/steve_jump"
+    ]
+  },
+  "entity.player.jump.second": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/jump/steve_jump"
+    ]
+  },
+  "entity.player.jump.third": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:sound_effects/player/jump/steve_jump",
+        "pitch": 1.3
+      }
+    ]
+  },
+  "entity.player.dash": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/dash/steve_dash"
+    ]
+  },
+  "entity.player.enter_world": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/enter_world/player_hit"
+    ]
+  },
+  "entity.player.respawn": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/respawn/respawn_dungeon"
+    ]
+  },
+  "entity.player.small_heal": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/heal/small_heal"
+    ]
+  },
+  "entity.player.mid_heal": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/heal/big_heal"
+    ]
+  },
+  "entity.player.big_heal": {
+    "category": "player",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:sound_effects/player/heal/big_heal",
+        "pitch": 1.1
+      }
+    ]
+  },
+  "entity.player.low_health": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/low_health/silence"
+    ]
+  },
+  "entity.player.critical_health": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/low_health/silence"
+    ]
+  },
+  "entity.player.elytra_dash": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/elytra_dash/silence"
+    ]
+  },
+  "entity.player.good_effect_start": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/effects/silence"
+    ]
+  },
+  "entity.player.bad_effect_start": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/effects/silence"
+    ]
+  },
+  "entity.player.effect_ended": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/effects/silence"
+    ]
+  },
+  "entity.player.effect_cleared": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/effects/silence"
+    ]
+  },
+  "entity.player.mid_fall": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/mid_fall/silence"
+    ]
+  },
+  "entity.player.fall_death": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/death/fall/silence"
+    ]
+  },
+  "entity.player.fire_death": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/death/fire/silence"
+    ]
+  },
+  "entity.player.magic_death": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/death/magic/silence"
+    ]
+  },
+  "entity.player.freeze_death": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/death/freeze/silence"
+    ]
+  },
+  "entity.player.drown_death": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/death/drown/silence"
+    ]
+  },
+  "entity.player.out_of_world_death": {
+    "category": "player",
+    "sounds": [
+      "ruby_music_additions:sound_effects/player/death/out_of_world/silence"
+    ]
+  },
+  "music.action.elytra": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/yinglong",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/wonderful_wings",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/wings_of_daedalus",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/wicked_wings",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/velocity_and_dynamisim",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/tour_of_tors",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/tianma",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/tense_takeoff",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/soothing_voyage",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/shrunk_soaring",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/roaming_wanderer",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/progression_and_passage",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/pixiu",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/pacy_piloting",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/mobile_maneuvers",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/locomotion",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/in_the_flow",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/icaria",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/glide",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/flight_of_fancy",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/excalibur_excursion",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/departures",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/celtic_crossing",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/canyon_clearance",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/elytra/minecraft/aviation",
+        "stream": true
+      }
+    ]
+  },
+  "music.action.minecart": {
+    "category": "music",
+    "sounds": []
+  },
+  "music.action.riding": {
+    "category": "music",
+    "sounds": []
+  },
+  "music.action.boat": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.river",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.ocean",
+        "type": "event"
+      }
+    ]
+  },
+  "music.action.sleep": {
+    "category": "music",
+    "sounds": []
+  },
+  "music.action.drowning": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/actions/drowning/minecraft/abyssal_monument_drowning",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/drowning/minecraft/coral_rise_drowning",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/actions/drowning/minecraft/radiant_ravine_drowning",
+        "stream": true
+      }
+    ]
+  },
+  "music.boss": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/cnidoblast",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/double_time",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/drawn",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/enderman",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/evoker",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/flurry",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/ghast",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/invocation",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/ivor_fight",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/kermetic",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/klyka",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/lickety_split",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/meta_menardi",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/metaluna",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/necromancer",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/nematocyst",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/nimbly_does_it",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/nothingness",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/pit_fight",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/pronto",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/raid_captain",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/redstone_monstrosity",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/routers",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/rush",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/scud",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/shattered",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/shing_on_the_double",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/spiders",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/squall",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/summit",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/swashes",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/swift_descent",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/tempest_golem",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/the_four_horsemen",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/time_is_of_the_essence",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/torn_acinder",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/truched",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/void",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/boss/minecraft/wither_storm",
+        "stream": true
+      }
+    ]
+  },
+  "music.boss.victory": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/boss/victory/minecraft/finally",
+        "stream": true
+      }
+    ]
+  },
+  "music.boss.defeat": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.menu.game_over",
+        "type": "event"
+      }
+    ]
+  },
+  "music.boss.silence": {
+    "category": "music",
+    "sounds": []
+  },
+  "music.game": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/game/minecraft/automatic_chicken_farm",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/clark",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/comforting_memories",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/command_block",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/dalarna",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/danny",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/dry_hands",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/earth",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/floating_dream",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/haggstrom",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/halland",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/harper",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/key",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/left_to_bloom",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/living_mice",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/mice_on_venus",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/minecraft",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/order_of_the_stone",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/oxygene",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/reuben",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/sprouting",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/stuga",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/subwoofer_lullaby",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/sweden",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/wet_feet",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/minecraft/wet_hands",
+        "stream": true
+      }
+    ]
+  },
+  "music.game.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/game/day/minecraft/dalarna",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/day/minecraft/halland",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/day/minecraft/redstonia_freewalk",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/day/minecraft/squid_coast",
+        "stream": true
+      }
+    ]
+  },
+  "music.game.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/game/night/minecraft/brunn",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/night/minecraft/chills",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/night/minecraft/dark_sky",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/night/minecraft/detective_jesse",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/night/minecraft/graveyard",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/night/minecraft/skogsstuga",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/night/minecraft/spoopy",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/night/minecraft/survival",
+        "stream": true
+      }
+    ]
+  },
+  "music.game.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/game/rain/minecraft/haven",
+        "stream": true
+      }
+    ]
+  },
+  "music.game.snow": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.snow_plains",
+        "type": "event"
+      }
+    ]
+  },
+  "music.game.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/game/underground/minecraft/spider_den",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/underground/minecraft/crypt",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/underground/minecraft/redstone_mines",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/underground/minecraft/fiery_forge",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/underground/minecraft/the_stronghold",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/underground/minecraft/cellar",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/underground/minecraft/spider_cave",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/underground/minecraft/vault",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/underground/minecraft/rune_room",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/underground/minecraft/guldrum",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/underground/minecraft/atop_the_maze",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/game/underground/minecraft/cave",
+        "stream": true
+      }
+    ]
+  },
+  "music.menu.title": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/menu/title/minecraft/finnbacka",
+        "stream": true
+      }
+    ]
+  },
+  "music.menu.title_full": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.menu",
+        "type": "event"
+      }
+    ]
+  },
+  "music.menu.realms": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/menu/realms/minecraft/aentra",
+        "stream": true
+      }
+    ]
+  },
+  "music.menu.multiplayer": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/menu/multiplayer/minecraft/intertile",
+        "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music/menu/multiplayer/minecraft/wanderlust",
+        "stream": true
+      }
+    ]
+  },
+  "music.menu.game_over": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/menu/game_over/minecraft/game_over_dungeons",
+        "stream": true
+      }
+    ]
+  },
+  "music.menu.continue": {
+    "category": "music",
+    "sounds": []
+  },
+  "music.boss.pinch": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/boss/pinch/minecraft/broken_heart_of_ender",
+        "stream": true
+      }
+    ]
+  },
+  "music.overworld.plains": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/overworld/plains/minecraft/pumpkin_pastures",
+        "stream": true,
+        "weight": 3
+      },
+      {
+        "name": "ruby_music_additions:music.game",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.plains.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.plains",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.plains.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.plains",
+        "type": "event",
+        "weight": 3
+      },
+      {
+        "name": "ruby_music_additions:music.game.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.plains.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.plains.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.meadow.day": {
+    "category": "music",
+    "sounds": [
+    {
+      "name": "minecraft:music.overworld.meadow",
+      "type": "event",
+      "weight": 3
+    },
+    {
+      "name": "ruby_music_additions:music.overworld.plains.day",
+      "type": "event"
+    }
+    ]
+  },
+  "music.overworld.meadow.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.meadow",
+        "type": "event",
+        "weight": 3
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.plains.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.meadow.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.meadow.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.swamp": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/overworld/swamp/minecraft/soggy_swamp",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music.game",
+        "type": "event"
+      },
+      {
+        "name": "minecraft:music.overworld.swamp",
+        "type": "event",
+        "weight": 3
+      }
+    ]
+  },
+  "music.overworld.swamp.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.swamp",
+        "type": "event",
+        "weight": 3
+      },
+      {
+        "name": "ruby_music_additions:music.game.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.swamp.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.swamp",
+        "type": "event",
+        "weight": 3
+      },
+      {
+        "name": "ruby_music_additions:music.game.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.swamp.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.swamp",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.swamp.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/swamp/underground/minecraft/soggier_cave",
+        "stream": true,
+        "weight": 3
+      }
+    ]
+  },
+  "music.overworld.forest": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/forest/minecraft/creeper_woods",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music.overworld.forest",
+        "type": "event",
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music.overworld.old_growth_taiga",
+        "type": "event",
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music.overworld.flower_forest",
+        "type": "event",
+        "weight": 2
+      }
+    ]
+  },
+  "music.overworld.forest.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.forest",
+        "type": "event",
+        "weight": 3
+      },
+      {
+        "name": "ruby_music_additions:music.game.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.forest.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.forest",
+        "type": "event",
+        "weight": 3
+      },
+      {
+        "name": "ruby_music_additions:music.game.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.forest.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.forest",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.forest.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.jungle": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.jungle",
+        "type": "event",
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music.overworld.bamboo_jungle",
+        "type": "event",
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music.overworld.sparse_jungle",
+        "type": "event",
+        "weight": 2
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/minecraft/dingy_jungle",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/minecraft/flooded_temple",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/minecraft/fossil_canyon",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/minecraft/jungle_biome",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/minecraft/jungle_hat",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/minecraft/jungle_hat",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/minecraft/overgrown_temple",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/minecraft/panda_nests",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/minecraft/panda_plateau",
+        "stream": true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/minecraft/the_ancient_hut",
+        "stream": true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.overworld.jungle.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.jungle",
+        "type": "event",
+        "weight": 3
+      },
+      {
+        "name": "ruby_music_additions:music.game.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.jungle.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.jungle",
+        "type": "event",
+        "weight": 3
+      },
+      {
+        "name": "ruby_music_additions:music.game.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.jungle.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.jungle",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.jungle.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/underground/minecraft/lava_cave",
+        "stream":true,
+ "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/underground/minecraft/treasure_cave",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/underground/minecraft/underground_river",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/underground/minecraft/panda_temple",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/underground/minecraft/dank_cave",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/underground/minecraft/hidden_rock_pool",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/underground/minecraft/creeper_pit",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/underground/minecraft/spider_nest",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/underground/minecraft/booby_trapped_tunnel",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/underground/minecraft/steamy_chamber",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/underground/minecraft/temple_tunnels",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/jungle/underground/minecraft/the_treasure_room",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.overworld.river": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.river.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.river",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.river.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.river",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.river.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.river.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.beach": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.river",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.ocean",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/beach/minecraft/squid_coast",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/beach/minecraft/mary",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/beach/minecraft/beach_house",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.overworld.beach.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.beach",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.beach.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.beach",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.beach.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.beach",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.beach.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.windswept_hills": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/ascension",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/cabin",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/endless_rampart",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/fizz",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/fog",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/frontier",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/gale_sanctum",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/garrison",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/golem_workshop",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/guantlet",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/high",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/legion",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/llama",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/low",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/misty_vista",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/obisdian_pinnacle",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/outside",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/outside2",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/ravine_ruins",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/skyroom",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/stairs",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/towering",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/vanguard",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/windswept_peaks",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.overworld.windswept_hills.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.windswept_hills",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.windswept_hills.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.windswept_hills",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.windswept_hills.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.windswept_hills",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.windswept_hills.snow": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.snow",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.windswept_hills.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/underground/minecraft/cave",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/underground/minecraft/inside",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/underground/minecraft/stables",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/windswept_hills/underground/minecraft/workshop",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.overworld.snow_plains": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/minecraft/frozen_ship",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/minecraft/igloos",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/minecraft/frozen_fjord",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/minecraft/outpost",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/minecraft/river_lock",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/minecraft/battlements",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/minecraft/bailey",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/minecraft/staff",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/minecraft/lone_fortress",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/minecraft/ice_cabin",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/minecraft/retlehs",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/minecraft/lookout",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.overworld.snow_plains.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.snow_plains",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.snow_plains.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.snow_plains",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.snow_plains.snow": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.snow",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.snow_plains.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/underground/minecraft/ice_cave",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/underground/minecraft/iron_mine",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/underground/minecraft/ice_dungeon",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/underground/minecraft/dining_hall",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/underground/minecraft/royal_quarters",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/underground/minecraft/gloomy_cave",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/underground/minecraft/light_cave",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/underground/minecraft/shelter",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/snow_plains/underground/minecraft/shrine",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.overworld.desert": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/overworld/desert/minecraft/cacti_canyon",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music.overworld.desert",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.desert.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.desert",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.desert.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.desert",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.desert.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/desert/underground/minecraft/desert_temple",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.overworld.desert.rain": {
+    "category": "music",
+    "sounds": []
+  },
+  "music.overworld.badlands": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.desert",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/badlands/minecraft/cacti_canyon",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "minecraft:music.overworld.badlands",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.badlands.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.badlands",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.desert.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.badlands.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.badlands",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.desert.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.badlands.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.desert.underground",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/badlands/underground/minecraft/desert_temple",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.overworld.badlands.rain": {
+    "category": "music",
+    "sounds": []
+  },
+  "music.overworld.savanna": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.savanna.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.savanna",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.savanna.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.savanna",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.savanna.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.savanna.rain": {
+    "category": "music",
+    "sounds": []
+  },
+  "music.overworld.mushroom_fields": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/mushroom_fields/minecraft/mooshroom_island",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.overworld.mushroom_fields.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.mushroom_fields",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.mushroom_fields.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.mushroom_fields",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.mushroom_fields.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.mushroom_fields.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.roofed_forest": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.forest",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/roofed_forest/minecraft/ground_floor",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.overworld.roofed_forest.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.forest.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.roofed_forest.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.forest.night",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/roofed_forest/night/minecraft/captivity",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/roofed_forest/night/minecraft/roof",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.overworld.roofed_forest.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.roofed_forest",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.roofed_forest.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.ocean": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.river",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.ocean.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.ocean",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.ocean.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.ocean",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.ocean.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.ocean",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.ocean.snow": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.snow",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.ocean.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/ocean/underground/minecraft/dry_dry_dungeon",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.overworld.sky": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music/overworld/sky/minecraft/skyland",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.overworld.sky.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.sky",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.sky.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.sky",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.sky.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.sky.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.sky.snow": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.snow",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.void": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.end",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.grove.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.grove",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.plains.snow_plains.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.grove.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.grove",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.plains.snow_plains.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.grove.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.grove.snow": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.snow",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.grove.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.snowy_slopes.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.snowy_slopes",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.plains.snow_plains.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.snowy_slopes.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.snowy_slopes",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.plains.snow_plains.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.snowy_slopes.snow": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.snow",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.snowy_slopes.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.snowy_slopes.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.frozen_peaks.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.frozen_peaks",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.windswept_hills.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.frozen_peaks.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.frozen_peaks",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.windswept_hills.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.frozen_peaks.snow": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.snow",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.frozen_peaks.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.frozen_peaks.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.stony_peaks.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.stony_peaks",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.windswept_hills.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.stony_peaks.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.stony_peaks",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.windswept_hills.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.stony_peaks.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.stony_peaks.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.stony_peaks.snow": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.snow",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.jagged_peaks.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.jagged_peaks",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.windswept_hills.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.jagged_peaks.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.jagged_peaks",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.windswept_hills.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.jagged_peaks.snow": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.snow",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.jagged_peaks.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.jagged_peaks.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.cherry_grove.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.cherry_grove",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.forest.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.cherry_grove.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.cherry_grove",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.forest.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.cherry_grove.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.cherry_grove.snow": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.snow",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.cherry_grove.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.mangrove_swamp": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.swamp",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.mangrove_swamp.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.swamp",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.swamp.day",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.mangrove_swamp.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.swamp",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.overworld.swamp.night",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.mangrove_swamp.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.mangrove_swamp.snow": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.snow",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.mangrove_swamp.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.pale_garden": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/overworld/roofed_forest/minecraft/ground_floor",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.overworld.pale_garden.day": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.pale_garden",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.pale_garden.night": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.pale_garden",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.pale_garden.rain": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.rain",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.pale_garden.snow": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.snow",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.pale_garden.underground": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game.underground",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.dripstone_caves": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.dripstone_caves",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.lush_caves": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.lush_caves",
+        "type": "event"
+      }
+    ]
+  },
+  "music.overworld.deep_dark": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.overworld.deep_dark",
+        "type": "event",
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/game/underground/minecraft/spider_cave",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/game/underground/minecraft/vault",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/game/underground/minecraft/the_stronghold",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.nether": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.nether",
+        "type": "event"
+      }
+    ]
+  },
+  "music.structures.bastion_remnant": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "minecraft:music.nether.nether_wastes",
+        "type": "event"
+      }
+    ]
+  },
+  "music.structures.desert_pyramid": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.overworld.desert",
+        "type": "event"
+      }
+    ]
+  },
+  "music.structures.end_city": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/structures/end_city/sonic/titanic_monarch_act2",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.structures.igloo": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/structures/igloo/minecraft/igloos",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.structures.jungle_temple": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/structures/jungle_temple/minecraft/panda_temple",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.structures.mineshaft": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/structures/mineshaft/super_mario/floro_sapien_caverns",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.structures.nether_bridge": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/structures/nether_bridge/sonic/lava_reef_act2",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.structures.ocean_monument": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/structures/ocean_monument/minecraft/abyssal_monument",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.structures.ocean_ruins": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/structures/ocean_ruins/minecraft/sunken_megalith",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.structures.pillager_outpost": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/structures/pillager_outpost/minecraft/tent",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.structures.ruined_portal": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/structures/ruined_portal/undertale-deltarune/core_approach",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.structures.shipwreck": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/structures/shipwreck/minecraft/mary",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.structures.stronghold": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/structures/stronghold/minecraft/the_stronghold",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.structures.swamp_hut": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.game",
+        "type": "event"
+      }
+    ]
+  },
+  "music.structures.village": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/structures/village/super_mario/toad_town",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music.structures.village.plains": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.structures.village",
+        "type": "event"
+      }
+    ]
+  },
+  "music.structures.village.taiga": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.structures.village",
+        "type": "event"
+      }
+    ]
+  },
+  "music.structures.village.desert": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.structures.village",
+        "type": "event"
+      }
+    ]
+  },
+  "music.structures.village.icy": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.structures.village",
+        "type": "event"
+      }
+    ]
+  },
+  "music.structures.village.savanna": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music.structures.village",
+        "type": "event"
+      }
+    ]
+  },
+  "music.structures.woodland_mansion": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/structures/woodland_mansion/minecraft/ground_level",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music_disc.city": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/records/city/sonic/empire_city_day",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/records/city/sonic/skyscraper_scamper_day",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music_disc.battle": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/records/battle/minecraft/breakneck_boogie",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "music_disc.racing": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "ruby_music_additions:music/records/racing/super_mario/music_park",
+        "stream":true,
+        "weight": 4
+      },
+      {
+        "name": "ruby_music_additions:music/records/racing/super_mario/neo_bowser_city",
+        "stream":true,
+        "weight": 4
+      }
+    ]
+  },
+  "ui.toast.music_start": {
+    "category": "master",
+    "sounds": []
+  }
+}

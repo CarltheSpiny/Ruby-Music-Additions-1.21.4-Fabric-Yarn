@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "ruby_music_additions",
+	"version": "${version}",
+	"name": "Ruby Music Additions",
+	"description": "A music mod that removes the long wait times between Music and adds conditional music everywhere, from biome-specific triggers to menu screens. Players can skip music too!",
+	"authors": [
+		"CarltheSpiny"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/ruby_music_additions/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.carlthespiny.ruby_music_additions.RubyMusicAdditions"
+		],
+		"client": [
+			"com.carlthespiny.ruby_music_additions.client.ClientEntrypoint"
+		]
+	},
+	"mixins": [
+		"ruby-music-additions.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.10",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*",
+		"fabric-key-binding-api-v1": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
