@@ -591,9 +591,14 @@
   "music.game.day": {
     "category": "music",
     "sounds": [
+
       {
         "name": "ruby_music_additions:music/game/day/minecraft/dalarna",
         "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music.game",
+        "type": "event"
       },
       {
         "name": "ruby_music_additions:music/game/day/minecraft/halland",
@@ -615,6 +620,10 @@
       {
         "name": "ruby_music_additions:music/game/night/minecraft/brunn",
         "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music.game",
+        "type": "event"
       },
       {
         "name": "ruby_music_additions:music/game/night/minecraft/chills",
@@ -652,6 +661,10 @@
       {
         "name": "ruby_music_additions:music/game/rain/minecraft/haven",
         "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music.game",
+        "type": "event"
       }
     ]
   },
@@ -660,6 +673,10 @@
     "sounds": [
       {
         "name": "ruby_music_additions:music.overworld.snow_plains",
+        "type": "event"
+      },
+      {
+        "name": "ruby_music_additions:music.game",
         "type": "event"
       }
     ]
@@ -714,6 +731,10 @@
       {
         "name": "ruby_music_additions:music/game/underground/minecraft/cave",
         "stream": true
+      },
+      {
+        "name": "ruby_music_additions:music.game",
+        "type": "event"
       }
     ]
   },
@@ -786,10 +807,6 @@
         "name": "ruby_music_additions:music/overworld/plains/minecraft/pumpkin_pastures",
         "stream": true,
         "weight": 3
-      },
-      {
-        "name": "ruby_music_additions:music.game",
-        "type": "event"
       }
     ]
   },
@@ -893,10 +910,6 @@
         "weight": 4
       },
       {
-        "name": "ruby_music_additions:music.game",
-        "type": "event"
-      },
-      {
         "name": "minecraft:music.overworld.swamp",
         "type": "event",
         "weight": 3
@@ -961,10 +974,6 @@
   "music.overworld.forest": {
     "category": "music",
     "sounds": [
-      {
-        "name": "ruby_music_additions:music.game",
-        "type": "event"
-      },
       {
         "name": "ruby_music_additions:music/overworld/forest/minecraft/creeper_woods",
         "stream": true,
@@ -1219,12 +1228,7 @@
   },
   "music.overworld.river": {
     "category": "music",
-    "sounds": [
-      {
-        "name": "ruby_music_additions:music.game",
-        "type": "event"
-      }
-    ]
+    "sounds": []
   },
   "music.overworld.river.day": {
     "category": "music",
@@ -1273,10 +1277,6 @@
   "music.overworld.beach": {
     "category": "music",
     "sounds": [
-      {
-        "name": "ruby_music_additions:music.game",
-        "type": "event"
-      },
       {
         "name": "ruby_music_additions:music.overworld.river",
         "type": "event"
@@ -1353,10 +1353,6 @@
   "music.overworld.windswept_hills": {
     "category": "music",
     "sounds": [
-      {
-        "name": "ruby_music_additions:music.game",
-        "type": "event"
-      },
       {
         "name": "ruby_music_additions:music/overworld/windswept_hills/minecraft/ascension",
         "stream":true,
@@ -1559,10 +1555,6 @@
   "music.overworld.snow_plains": {
     "category": "music",
     "sounds": [
-      {
-        "name": "ruby_music_additions:music.game",
-        "type": "event"
-      },
       {
         "name": "ruby_music_additions:music/overworld/snow_plains/minecraft/frozen_ship",
         "stream":true,
@@ -1780,10 +1772,6 @@
         "type": "event"
       },
       {
-        "name": "ruby_music_additions:music.game",
-        "type": "event"
-      },
-      {
         "name": "ruby_music_additions:music/overworld/badlands/minecraft/cacti_canyon",
         "stream":true,
         "weight": 4
@@ -1844,12 +1832,7 @@
   },
   "music.overworld.savanna": {
     "category": "music",
-    "sounds": [
-      {
-        "name": "ruby_music_additions:music.game",
-        "type": "event"
-      }
-    ]
+    "sounds": []
   },
   "music.overworld.savanna.day": {
     "category": "music",
@@ -1893,10 +1876,6 @@
   "music.overworld.mushroom_fields": {
     "category": "music",
     "sounds": [
-      {
-        "name": "ruby_music_additions:music.game",
-        "type": "event"
-      },
       {
         "name": "ruby_music_additions:music/overworld/mushroom_fields/minecraft/mooshroom_island",
         "stream":true,
@@ -2086,10 +2065,6 @@
   "music.overworld.sky": {
     "category": "music",
     "sounds": [
-      {
-        "name": "ruby_music_additions:music.game",
-        "type": "event"
-      },
       {
         "name": "ruby_music_additions:music/overworld/sky/minecraft/skyland",
         "stream":true,

@@ -1,13 +1,14 @@
 package com.carlthespiny.ruby_music_additions.mixin;
 
+import com.carlthespiny.ruby_music_additions.RubyMusicAdditions;
 import com.carlthespiny.ruby_music_additions.client.Common;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.minecraft.client.MinecraftClient;
-import net.minecraft.client.sound.MusicInstance;
 import net.minecraft.client.sound.MusicTracker;
 import net.minecraft.client.sound.SoundInstance;
 import net.minecraft.sound.MusicSound;
+import net.minecraft.sound.SoundEvent;
 import net.minecraft.util.math.MathHelper;
 import net.minecraft.util.math.random.Random;
 import org.jetbrains.annotations.Nullable;
@@ -26,8 +27,6 @@ public class MusicTrackerMixin {
     @Nullable @Shadow
     private SoundInstance current;
     @Shadow
-    private float volume = 1.0F;
-    @Shadow
     private int timeUntilNextSong = 100;
 
     /**
@@ -36,42 +35,38 @@ public class MusicTrackerMixin {
      */
     @Overwrite
     public void tick() {
-        MusicInstance musicInstance = this.client.getMusicInstance();
-        float f = musicInstance.volume();
+        MusicSound musicInstance = this.client.getMusicType();
         // Skip music when key is pressed
         if (Common.skip) {
+            RubyMusicAdditions.LOGGER.debug("skipping");
             this.client.getSoundManager().stop(this.current);
             this.current = null;
             this.timeUntilNextSong = 0;
             Common.skip = false;
         }
 
-        if (this.current != null && this.volume != f) {
-            boolean bl = this.canFadeTowardsVolume(f);
-            if (!bl) {
-                return;
-            }
-        }
-
-        MusicSound musicSound = musicInstance.music();
-        if (musicSound == null) {
+        if (musicInstance == null) {
+            RubyMusicAdditions.LOGGER.debug("removing wait");
             this.timeUntilNextSong = Math.max(this.timeUntilNextSong, 100);
         } else {
             if (this.current != null) {
-                if (musicInstance.shouldReplace(this.current)) {
+                if (!((SoundEvent)musicInstance.getSound().value()).getId().equals(this.current.getId()) && musicInstance.shouldReplaceCurrentMusic()) {
+                    RubyMusicAdditions.LOGGER.debug("music requested to replace current");
                     this.client.getSoundManager().stop(this.current);
-                    this.timeUntilNextSong = MathHelper.nextInt(this.random, 0, musicSound.getMinDelay() / 2);
+                    this.timeUntilNextSong = MathHelper.nextInt(this.random, 0, musicInstance.getMinDelay() / 2);
                 }
 
                 if (!this.client.getSoundManager().isPlaying(this.current)) {
+                    RubyMusicAdditions.LOGGER.debug("manager is not playing current, reducing wait time");
                     this.current = null;
-                    this.timeUntilNextSong = Math.min(this.timeUntilNextSong, MathHelper.nextInt(this.random, musicSound.getMinDelay(), musicSound.getMaxDelay()));
+                    this.timeUntilNextSong = Math.min(this.timeUntilNextSong, MathHelper.nextInt(this.random, musicInstance.getMinDelay(), musicInstance.getMaxDelay()));
                 }
             }
 
             this.timeUntilNextSong = Math.min(this.timeUntilNextSong, 0);
 
             if (this.current == null) {
+                RubyMusicAdditions.LOGGER.debug("playing ticked music");
                 this.play(musicInstance);
             }
 
@@ -79,10 +74,6 @@ public class MusicTrackerMixin {
     }
 
     @Shadow
-    public void play(MusicInstance music) {}
+    public void play(MusicSound music) {}
 
-    @Shadow
-    private boolean canFadeTowardsVolume(float volume) {
-        return false;
-    }
 }

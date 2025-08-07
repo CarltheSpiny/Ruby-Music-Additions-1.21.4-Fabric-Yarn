@@ -69,7 +69,7 @@ public enum MusicIconInfo {
 
     public void renderIcon(DrawContext context) {
         RenderSystem.enableBlend();
-        context.drawGuiTexture(RenderLayer::getGuiTextured, this.textureLocation, 6, 6, 20, 20);
+        context.drawGuiTexture(this.textureLocation, 6, 6, 20, 20);
         RenderSystem.enableBlend();
     }
 }

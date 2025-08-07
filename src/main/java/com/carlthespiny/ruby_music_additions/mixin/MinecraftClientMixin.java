@@ -1,5 +1,6 @@
 package com.carlthespiny.ruby_music_additions.mixin;
 
+import com.carlthespiny.ruby_music_additions.RubyMusicAdditions;
 import com.carlthespiny.ruby_music_additions.client.Common;
 import com.carlthespiny.ruby_music_additions.registries.SoundEventsRegistry;
 import com.carlthespiny.ruby_music_additions.util.BossMusicHelper;
@@ -14,9 +15,10 @@ import net.minecraft.client.gui.screen.multiplayer.MultiplayerScreen;
 import net.minecraft.client.network.ClientPlayerEntity;
 import net.minecraft.client.realms.gui.screen.RealmsBackupScreen;
 import net.minecraft.client.realms.gui.screen.RealmsScreen;
-import net.minecraft.client.sound.MusicInstance;
 import net.minecraft.client.sound.MusicTracker;
 import net.minecraft.entity.LivingEntity;
+import net.minecraft.entity.effect.StatusEffect;
+import net.minecraft.entity.effect.StatusEffects;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.entity.vehicle.BoatEntity;
 import net.minecraft.entity.vehicle.MinecartEntity;
@@ -34,6 +36,7 @@ import net.minecraft.world.LightType;
 import net.minecraft.world.World;
 import net.minecraft.world.biome.Biome;
 import net.minecraft.world.biome.BiomeKeys;
+import net.minecraft.world.dimension.DimensionType;
 import net.minecraft.world.dimension.DimensionTypes;
 import org.spongepowered.asm.mixin.*;
 
@@ -65,9 +68,9 @@ public abstract class MinecraftClientMixin {
      * @reason Changes the music so it returns the correct situational one
      */
     @Overwrite
-    public MusicInstance getMusicInstance() {
+    public MusicSound getMusicType() {
         if (this.currentScreen instanceof CreditsScreen) {
-            return new MusicInstance(MusicType.CREDITS);
+            return MusicType.CREDITS;
         } else if (this.currentScreen instanceof TitleScreen) {
             return this.createGameMusic(SoundEventsRegistry.MUSIC_MENU_TITLE, true);
         } else if (currentScreen instanceof RealmsScreen || currentScreen instanceof RealmsBackupScreen) {
@@ -80,9 +83,9 @@ public abstract class MinecraftClientMixin {
             PlayerEntity player = this.player;
             World world = this.player.getWorld();
             boolean isUnderground = this.player.getMoodPercentage() * 100f > 1 && !world.isSkyVisible(player.getBlockPos());
-            MusicInstance drowningMusic = new MusicInstance(new MusicSound(SoundEventsRegistry.MUSIC_ACTION_DROWNING, 0, 0, false));
+            MusicSound drowningMusic = new MusicSound(SoundEventsRegistry.MUSIC_ACTION_DROWNING, 0, 0, false);
 
-            boolean isDrowningPlaying = musicTracker.isPlayingType(drowningMusic.music());
+            boolean isDrowningPlaying = musicTracker.isPlayingType(drowningMusic);
             boolean isOutOfWater = (player.getAir() > 0);
             if (isDrowningPlaying && isOutOfWater)
                 Common.skip = true;
@@ -102,9 +105,9 @@ public abstract class MinecraftClientMixin {
                     } else if (BossMusicHelper.getShouldPlayBossMusic() && BossMusicHelper.getShouldBossVictoryMusic() && BossMusicHelper.isBossDefeated()) {
                         return this.createGameMusic(SoundEventsRegistry.MUSIC_BOSS_SILENCE, true);
                     } else if (BossMusicHelper.getShouldPlayBossMusic() && !BossMusicHelper.isBossDefeated()) {
-                        return new MusicInstance(MusicType.DRAGON);
+                        return MusicType.DRAGON;
                     } else {
-                        return new MusicInstance(MusicType.END);
+                        return MusicType.END;
                     }
                 } else if (BossMusicHelper.getBossName().contains("entity")) {
                     BossMusicHelper.setBossName("none");
@@ -128,13 +131,18 @@ public abstract class MinecraftClientMixin {
                 return getActionOrCreative(world, player, isUnderground);
             }
         } else {
-            return new MusicInstance(MusicType.MENU, 1f);
+            return MusicType.MENU;
         }
     }
 
     @Unique
-    public MusicInstance getActionOrCreative(World world, PlayerEntity player, boolean isUnderground) {
-        if (player.hasVehicle() || player.isSleeping()) {
+    public MusicSound getActionOrCreative(World world, PlayerEntity player, boolean isUnderground) {
+        // print out the key
+        RegistryKey<DimensionType> worldKey = world.getDimensionEntry().getKey().orElse(DimensionTypes.OVERWORLD);
+        // RubyMusicAdditions.LOGGER.info("The key for this dimension or world is: " + worldKey.getValue().toTranslationKey());
+        if (player.getActiveStatusEffects().containsKey(StatusEffects.TRIAL_OMEN)) {
+            return this.createGameMusic(SoundEventsRegistry.MUSIC_BOSS, true);
+        } else if (player.hasVehicle() || player.isSleeping()) {
             if (player.getVehicle() instanceof MinecartEntity) {
                 return this.createGameMusic(SoundEventsRegistry.MUSIC_ACTION_MINECART, true);
             } else if (player.getVehicle() instanceof BoatEntity) {
@@ -147,30 +155,39 @@ public abstract class MinecraftClientMixin {
                 return this.createGameMusic(SoundEventsRegistry.MUSIC_ACTION_SLEEP, true);
 
             } else {
-                return new MusicInstance(MusicType.GAME);
+                return MusicType.GAME;
             }
-        } else if (player.isGliding() && !player.isOnGround()) {
+        } else if (player.isFallFlying() && !player.isOnGround()) {
             return this.createGameMusic(SoundEventsRegistry.MUSIC_ACTION_ELYTRA, true);
 
         } else if (player.getAir() <= 0 && player.isSubmergedInWater()) {
            return this.createGameMusic(SoundEventsRegistry.MUSIC_ACTION_DROWNING, true);
 
         } else if (world.getDimensionEntry().getKey().orElse(DimensionTypes.OVERWORLD) == DimensionTypes.THE_END) {
-             return new MusicInstance(MusicType.END);
+            return MusicType.END;
+        } else if (world.getDimensionEntry().getKey().orElse(DimensionTypes.OVERWORLD).getValue().getPath().contains("moon")) {
+            return MusicType.END;
+        } else if (world.getDimensionEntry().getKey().orElse(DimensionTypes.OVERWORLD).getValue().getPath().contains("mars")) {
+            return this.createGameMusic(RegistryEntry.of(SoundEvent.of(Identifier.of("minecraft:music.nether"))));
+        } else if (world.getDimensionEntry().getKey().orElse(DimensionTypes.OVERWORLD).getValue().getPath().contains("venus")) {
+            return this.createGameMusic(RegistryEntry.of(SoundEvent.of(Identifier.of("minecraft:music.nether"))));
+        }  else if (world.getDimensionEntry().getKey().orElse(DimensionTypes.OVERWORLD).getValue().getPath().contains("jupiter")) {
+            return MusicType.END;
+        } else if (world.getDimensionEntry().getKey().orElse(DimensionTypes.OVERWORLD).getValue().getPath().contains("europa")) {
+            return this.createGameMusic(RegistryEntry.of(SoundEvent.of(Identifier.of("ruby_music_additions:music.overworld.snow_plains.night"))));
         } else {
             return getOverworldOrNether(world, player, isUnderground);
         }
     }
 
     @Unique
-    public MusicInstance getOverworldOrNether(World world, PlayerEntity player, boolean isUnderground) {
-        buildLimit = player.getWorld().getTopYInclusive();
+    public MusicSound getOverworldOrNether(World world, PlayerEntity player, boolean isUnderground) {
+        buildLimit = player.getWorld().getTopY();
         boolean isInSky = player.getEyeY() >= skyYLevel;
         RegistryEntry<Biome> biomeEntry = world.getBiome(player.getBlockPos());
-        float f = biomeEntry.value().getMusicVolume();
         Biome currentBiome = biomeEntry.value();
-        RegistryKey<Biome> biomeKey = biomeEntry.getKey().orElse(null);
-
+        RegistryKey<Biome> biomeKey = biomeEntry.getKey().orElse(BiomeKeys.PLAINS);
+        // RubyMusicAdditions.LOGGER.info("The name/key of this biome canditate is: " + biomeKey.getValue().toString());
         // assert biomeKey != null;
         boolean isUndergroundBiome = biomeKey.equals(BiomeKeys.LUSH_CAVES) || biomeKey.equals(BiomeKeys.DRIPSTONE_CAVES) || biomeKey.equals(BiomeKeys.DEEP_DARK);
         boolean isWaterBiome = biomeKey.equals(BiomeKeys.OCEAN) || biomeKey.equals(BiomeKeys.DEEP_OCEAN) || biomeKey.equals(BiomeKeys.WARM_OCEAN)
@@ -178,7 +195,7 @@ public abstract class MinecraftClientMixin {
                 || biomeKey.equals(BiomeKeys.DEEP_COLD_OCEAN) || biomeKey.equals(BiomeKeys.DEEP_FROZEN_OCEAN);
 
         boolean isActuallyRaining = world.hasRain(player.getBlockPos());
-        boolean isActuallySnowing = (currentBiome.canSetSnow(world, player.getBlockPos())) || (currentBiome.getPrecipitation(player.getBlockPos(), player.getWorld().getSeaLevel()) == Biome.Precipitation.SNOW && world.isRaining());
+        boolean isActuallySnowing = (currentBiome.canSetSnow(world, player.getBlockPos())) || (currentBiome.getPrecipitation(player.getBlockPos()) == Biome.Precipitation.SNOW && world.isRaining());
 
         if (world.getDimensionEntry().getKey().orElse(DimensionTypes.OVERWORLD) != DimensionTypes.THE_NETHER && !player.isSubmergedInWater() && !checkUndergroundSituations(player, world, biomeEntry, isUnderground)) {
             if (!world.isRaining() && !isUndergroundBiome && !player.isSubmergedInWater() && !player.isTouchingWater()) {
@@ -187,9 +204,9 @@ public abstract class MinecraftClientMixin {
                 } else if (getTimeOfDay(world).equals("night")) {
                     return this.createGameMusic(RegistryEntry.of(SoundEvent.of(Identifier.of(getIdentifier(biomeEntry, false, true, false, false, isInSky)))));
                 }
-                return new MusicInstance(MusicType.GAME);
+                return MusicType.GAME;
             } else {
-                if (!(currentBiome.getPrecipitation(player.getBlockPos(), player.getWorld().getSeaLevel()) == Biome.Precipitation.NONE)) {
+                if (!(currentBiome.getPrecipitation(player.getBlockPos()) == Biome.Precipitation.NONE)) {
                     if (isActuallySnowing) {
                         return this.createGameMusic(RegistryEntry.of(SoundEvent.of(Identifier.of(getIdentifier(biomeEntry, false, false, false, true, isInSky)))));
 
@@ -198,12 +215,12 @@ public abstract class MinecraftClientMixin {
                     }
                 }
 
-                Optional<DataPool<MusicSound>> optional = ((Biome)biomeEntry.value()).getMusic();
-                if (optional.isPresent()) {
-                    Optional<MusicSound> optional2 = ((DataPool)optional.get()).getDataOrEmpty(world.random);
-                    return new MusicInstance((MusicSound)optional2.orElse((MusicSound) null), f);
+                RegistryEntry<Biome> registryEntry = this.player.getWorld().getBiome(this.player.getBlockPos());
+                MusicSound biomeMusic = registryEntry.value().getMusic().orElse(MusicType.GAME);
+                if (!registryEntry.isIn(BiomeTags.PLAYS_UNDERWATER_MUSIC)) {
+                    return biomeMusic;
                 } else {
-                    return new MusicInstance(MusicType.GAME, f);
+                    return MusicType.GAME;
                 }
             }
         } else {
@@ -212,9 +229,9 @@ public abstract class MinecraftClientMixin {
                     return executeUndergroundChecks(biomeEntry);
                 }
 
-                if (player.isSubmergedInWater() || player.isTouchingWater() && player.getAir() != 0) {
+                if (player.isSubmergedInWater() || (player.isTouchingWater() && player.getAir() > 0)) {
                     if(biomeEntry.isIn(BiomeTags.PLAYS_UNDERWATER_MUSIC) || isWaterBiome) {
-                        return new MusicInstance(MusicType.UNDERWATER);
+                        return MusicType.UNDERWATER;
 
                     } else if (checkUndergroundSituations(player, world, biomeEntry, isUnderground)) {
                         return executeUndergroundChecks(biomeEntry);
@@ -222,13 +239,13 @@ public abstract class MinecraftClientMixin {
                         return this.createGameMusic(SoundEvents.MUSIC_UNDER_WATER);
                     }
                 } else {
-                    return new MusicInstance(MusicType.GAME, f);
+                    return MusicType.GAME;
                 }
             } else {
                 if (world.getDimensionEntry().getKey().orElse(DimensionTypes.OVERWORLD) == DimensionTypes.THE_NETHER) {
                     return this.createGameMusic(RegistryEntry.of(SoundEvent.of(Identifier.of("minecraft:music.nether." + getNetherBiomeString(biomeEntry)))));
                 } else {
-                    return new MusicInstance(MusicType.GAME, f);
+                    return MusicType.GAME;
                 }
             }
         }
@@ -244,7 +261,7 @@ public abstract class MinecraftClientMixin {
             if (isDay || isNight || isRaining) {
                 return "ruby_music_additions:music." + createStringForBiome(biomeEntry) + addOverworldContext(isDay, isNight, isRaining, isSnowing);
             } else if (isSnowing) {
-                if (biomeEntry.value().getPrecipitation(player.getBlockPos(), player.getWorld().getSeaLevel()) == Biome.Precipitation.SNOW) {
+                if (biomeEntry.value().getPrecipitation(player.getBlockPos()) == Biome.Precipitation.SNOW) {
                     return "ruby_music_additions:music." + createStringForBiome(biomeEntry) + addOverworldContext(false, false, false, true);
                 } else {
                     return "ruby_music_additions:music.overworld.snow_plains.snow";
@@ -369,10 +386,6 @@ public abstract class MinecraftClientMixin {
                 return "overworld.deep_dark";
 
             }
-            if (biomeKey.equals(BiomeKeys.PALE_GARDEN)) {
-                return "overworld.pale_garden";
-
-            }
             if (biomeKey.equals(BiomeKeys.MANGROVE_SWAMP)) {
                 return "overworld.mangrove_swamp";
 
@@ -472,7 +485,7 @@ public abstract class MinecraftClientMixin {
     }
 
     @Unique
-    public MusicInstance executeUndergroundChecks(RegistryEntry<Biome> biomeEntry) {
+    public MusicSound executeUndergroundChecks(RegistryEntry<Biome> biomeEntry) {
         Biome biome = biomeEntry.value();
         RegistryKey<Biome> biomeKey = biomeEntry.getKey().orElse(null);
         if (biomeKey != null) {
@@ -488,16 +501,16 @@ public abstract class MinecraftClientMixin {
                 return this.createGameMusic(RegistryEntry.of(SoundEvent.of(Identifier.of(biomeString))));
             }
         }
-        return new MusicInstance(MusicType.GAME, 1f);
+        return MusicType.GAME;
     }
 
     @Unique
-    public MusicInstance createGameMusic(RegistryEntry<SoundEvent> soundEntry) {
+    public MusicSound createGameMusic(RegistryEntry<SoundEvent> soundEntry) {
         return this.createGameMusic(soundEntry, false);
     }
 
     @Unique
-    public MusicInstance createGameMusic(RegistryEntry<SoundEvent> soundEntry, boolean shouldReplace) {
-        return new MusicInstance(new MusicSound(soundEntry, 12000, 24000, shouldReplace));
+    public MusicSound createGameMusic(RegistryEntry<SoundEvent> soundEntry, boolean shouldReplace) {
+        return new MusicSound(soundEntry, 12000, 24000, shouldReplace);
     }
 }

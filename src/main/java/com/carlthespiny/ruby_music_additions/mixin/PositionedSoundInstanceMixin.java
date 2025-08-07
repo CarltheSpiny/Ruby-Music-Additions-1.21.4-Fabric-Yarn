@@ -30,12 +30,12 @@ public class PositionedSoundInstanceMixin {
         if (MinecraftClient.getInstance().player != null) {
             if (MinecraftClient.getInstance().player.clientWorld.getLevelProperties().isHardcore() || MinecraftClient.getInstance().player.clientWorld.getLevelProperties().getDifficulty() == Difficulty.HARD) {
                 if (shouldPitchSound(sound)) {
-                    return new PositionedSoundInstance(sound.id(), SoundCategory.MUSIC, 1.0F, 0.5F, SoundInstance.createRandom(), false, 0, SoundInstance.AttenuationType.NONE, (double)0.0F, (double)0.0F, (double)0.0F, true);
+                    return new PositionedSoundInstance(sound.getId(), SoundCategory.MUSIC, 1.0F, 0.5F, SoundInstance.createRandom(), false, 0, SoundInstance.AttenuationType.NONE, (double)0.0F, (double)0.0F, (double)0.0F, true);
                 } else
-                    return new PositionedSoundInstance(sound.id(), SoundCategory.MUSIC, 1.0F, 1.0F, SoundInstance.createRandom(), false, 0, SoundInstance.AttenuationType.NONE, (double)0.0F, (double)0.0F, (double)0.0F, true);
+                    return new PositionedSoundInstance(sound.getId(), SoundCategory.MUSIC, 1.0F, 1.0F, SoundInstance.createRandom(), false, 0, SoundInstance.AttenuationType.NONE, (double)0.0F, (double)0.0F, (double)0.0F, true);
             }
         }
-        return new PositionedSoundInstance(sound.id(), SoundCategory.MUSIC, 1.0F, 1.0F, SoundInstance.createRandom(), false, 0, SoundInstance.AttenuationType.NONE, (double)0.0F, (double)0.0F, (double)0.0F, true);
+        return new PositionedSoundInstance(sound.getId(), SoundCategory.MUSIC, 1.0F, 1.0F, SoundInstance.createRandom(), false, 0, SoundInstance.AttenuationType.NONE, (double)0.0F, (double)0.0F, (double)0.0F, true);
     }
 
     /**
@@ -46,19 +46,19 @@ public class PositionedSoundInstanceMixin {
     public static PositionedSoundInstance master(SoundEvent sound, float pitch, float volume) {
         MusicToast musicToast = MinecraftClient.getInstance().getToastManager().getToast(MusicToast.class, MusicToast.MUSIC_TOKEN);
         if (musicToast != null) {
-            if (sound.id().getPath().contains("ui.toast.in")) {
-                return new PositionedSoundInstance(SoundEvents.ENTITY_EXPERIENCE_ORB_PICKUP.id(), SoundCategory.MASTER, volume, pitch, SoundInstance.createRandom(), false, 0, SoundInstance.AttenuationType.NONE, (double)0.0F, (double)0.0F, (double)0.0F, true);
-            } else if (sound.id().getPath().contains("ui.toast.in")) {
-                return new PositionedSoundInstance(SoundEvents.UI_TOAST_OUT.id(), SoundCategory.MASTER, volume, pitch, SoundInstance.createRandom(), false, 0, SoundInstance.AttenuationType.NONE, (double)0.0F, (double)0.0F, (double)0.0F, true);
+            if (sound.getId().getPath().contains("ui.toast.in")) {
+                return new PositionedSoundInstance(SoundEvents.ENTITY_EXPERIENCE_ORB_PICKUP.getId(), SoundCategory.MASTER, volume, pitch, SoundInstance.createRandom(), false, 0, SoundInstance.AttenuationType.NONE, (double)0.0F, (double)0.0F, (double)0.0F, true);
+            } else if (sound.getId().getPath().contains("ui.toast.in")) {
+                return new PositionedSoundInstance(SoundEvents.UI_TOAST_OUT.getId(), SoundCategory.MASTER, volume, pitch, SoundInstance.createRandom(), false, 0, SoundInstance.AttenuationType.NONE, (double)0.0F, (double)0.0F, (double)0.0F, true);
             }
 
         }
-        return new PositionedSoundInstance(sound.id(), SoundCategory.MASTER, volume, pitch, SoundInstance.createRandom(), false, 0, SoundInstance.AttenuationType.NONE, (double)0.0F, (double)0.0F, (double)0.0F, true);
+        return new PositionedSoundInstance(sound.getId(), SoundCategory.MASTER, volume, pitch, SoundInstance.createRandom(), false, 0, SoundInstance.AttenuationType.NONE, (double)0.0F, (double)0.0F, (double)0.0F, true);
     }
 
     @Unique
     private static boolean shouldPitchSound(SoundEvent sound) {
-        Identifier soundLocation = sound.id();
+        Identifier soundLocation = sound.getId();
         if (soundLocation.equals(Identifier.of("ruby_music_additions", "music.menu.title"))) {
             return false;
         } else if (soundLocation.equals(Identifier.of("ruby_music_additions", "music.menu.realms"))) {
@@ -83,7 +83,7 @@ public class PositionedSoundInstanceMixin {
             return false;
         } else if (soundLocation.equals(Identifier.of("ruby_music_additions", "music.boss.victory"))) {
             return false;
-        } else if (soundLocation.equals(SoundEvents.MUSIC_DRAGON.value().id())) {
+        } else if (soundLocation.equals(SoundEvents.MUSIC_DRAGON.value().getId())) {
             return false;
         } else {
             return true;

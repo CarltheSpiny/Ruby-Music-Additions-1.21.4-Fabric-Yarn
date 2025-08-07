@@ -7,6 +7,7 @@ import net.minecraft.advancement.AdvancementFrame;
 import net.minecraft.client.font.TextRenderer;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.render.RenderLayer;
+import net.minecraft.client.toast.AdvancementToast;
 import net.minecraft.client.toast.Toast;
 import net.minecraft.client.toast.ToastManager;
 import net.minecraft.util.Identifier;
@@ -47,7 +48,7 @@ public class MusicToast implements Toast {
         return this.currentToken;
     }
 
-    @Override
+    // @Override
     public void update(ToastManager manager, long time) {
         AdvancementDisplay advancementDisplay = this.getDisplay(this.rubySoundEvent.getIconInfo());
         if (advancementDisplay == null) {
@@ -65,59 +66,59 @@ public class MusicToast implements Toast {
     }
 
     @Override
-    public void draw(DrawContext context, TextRenderer textRenderer, long startTime) {
+    public Toast.Visibility draw(DrawContext context, ToastManager manager, long startTime) {
         AdvancementDisplay advancementDisplay = this.getDisplay(this.rubySoundEvent.getIconInfo());
         drawToastBanner(this.rubySoundEvent.getMusicContext(), context);
         this.rubySoundEvent.getIconInfo().renderIcon(context);
-        context.drawText(textRenderer, this.rubySoundEvent.getGameTitleComponent(this.rubySoundEvent.getIconInfo()), 32, 7, -256, false);
-        context.drawText(textRenderer, this.rubySoundEvent.getSongTitleComponent(), 32, 18, -256, false);
+        context.drawText(manager.getClient().textRenderer, this.rubySoundEvent.getGameTitleComponent(this.rubySoundEvent.getIconInfo()), 32, 7, -256, false);
+        context.drawText(manager.getClient().textRenderer, this.rubySoundEvent.getSongTitleComponent(), 32, 18, -256, false);
         if (!this.soundPlayed && startTime > 0L) {
             this.soundPlayed = true;
         }
 
         if (Common.skip)
-            this.visibility = Visibility.HIDE;
+            return Visibility.HIDE;
         else
-            this.visibility = startTime >= 2500L ? Visibility.HIDE : Visibility.SHOW;
+            return startTime >= 2500L ? Visibility.HIDE : Visibility.SHOW;
     }
 
     public void drawToastBanner(MusicContext musicContext, DrawContext drawContext) {
         if (musicContext != null) {
             if (musicContext.isFinalized()) {
                 if (musicContext.isInEnd()) {
-                    drawContext.drawGuiTexture(RenderLayer::getGuiTextured, END_BACKGROUND, 0, 0, 160, 32);
+                    drawContext.drawGuiTexture(END_BACKGROUND, 0, 0, 160, 32);
                 } else if (musicContext.isInNether()) {
-                    drawContext.drawGuiTexture(RenderLayer::getGuiTextured, NETHER_BACKGROUND, 0, 0, 160, 32);
+                    drawContext.drawGuiTexture(NETHER_BACKGROUND, 0, 0, 160, 32);
 
                 } else if (musicContext.isUnderwater()) {
-                    drawContext.drawGuiTexture(RenderLayer::getGuiTextured, UNDERWATER_BACKGROUND, 0, 0, 160, 32);
+                    drawContext.drawGuiTexture(UNDERWATER_BACKGROUND, 0, 0, 160, 32);
 
                 } else if (musicContext.isUnderground()) {
-                    drawContext.drawGuiTexture(RenderLayer::getGuiTextured, UNDERGROUND_BACKGROUND, 0, 0, 160, 32);
+                    drawContext.drawGuiTexture(UNDERGROUND_BACKGROUND, 0, 0, 160, 32);
 
                 } else if (musicContext.isSnowy()) {
-                    drawContext.drawGuiTexture(RenderLayer::getGuiTextured, SNOW_BACKGROUND, 0, 0, 160, 32);
+                    drawContext.drawGuiTexture(SNOW_BACKGROUND, 0, 0, 160, 32);
 
                 } else if (musicContext.isRainy()) {
-                    drawContext.drawGuiTexture(RenderLayer::getGuiTextured, RAIN_BACKGROUND, 0, 0, 160, 32);
+                    drawContext.drawGuiTexture(RAIN_BACKGROUND, 0, 0, 160, 32);
 
                 } else if (musicContext.isDayTime()) {
-                    drawContext.drawGuiTexture(RenderLayer::getGuiTextured, DAY_BACKGROUND, 0, 0, 160, 32);
+                    drawContext.drawGuiTexture(DAY_BACKGROUND, 0, 0, 160, 32);
 
                 } else if (musicContext.isNightTime()) {
-                    drawContext.drawGuiTexture(RenderLayer::getGuiTextured, NIGHT_BACKGROUND, 0, 0, 160, 32);
+                    drawContext.drawGuiTexture(NIGHT_BACKGROUND, 0, 0, 160, 32);
 
                 } else {
                     // render day here
-                    drawContext.drawGuiTexture(RenderLayer::getGuiTextured, DAY_BACKGROUND, 0, 0, 160, 32);
+                    drawContext.drawGuiTexture(DAY_BACKGROUND, 0, 0, 160, 32);
                 }
             } else {
                 // render day here
-                drawContext.drawGuiTexture(RenderLayer::getGuiTextured, DAY_BACKGROUND, 0, 0, 160, 32);
+                drawContext.drawGuiTexture(DAY_BACKGROUND, 0, 0, 160, 32);
             }
         } else {
             // render minecraft here
-            drawContext.drawGuiTexture(RenderLayer::getGuiTextured, TEXTURE, 6, 6, 20, 20);
+            drawContext.drawGuiTexture(TEXTURE, 6, 6, 20, 20);
         }
     }
 
@@ -130,7 +131,6 @@ public class MusicToast implements Toast {
         public MusicToastToken(String id) {
             this.id = id;
         }
-
         public String getId() {
             return id;
         }

@@ -618,11 +618,7 @@
         "name": "music/game/deeper",
         "stream": true,
         "volume": 0.4
-      },
-	  {
-			"name": "ruby_music_additions:music.game.underground",
-			"type": "event"
-	  }
+      }
     ]
   },
   "music.overworld.flower_forest": {

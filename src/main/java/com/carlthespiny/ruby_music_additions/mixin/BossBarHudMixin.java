@@ -10,8 +10,6 @@ import net.minecraft.client.gui.hud.BossBarHud;
 import net.minecraft.client.gui.hud.ClientBossBar;
 import net.minecraft.entity.boss.BossBar;
 import net.minecraft.text.Text;
-import net.minecraft.util.profiler.Profiler;
-import net.minecraft.util.profiler.Profilers;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Overwrite;
@@ -38,8 +36,7 @@ public class BossBarHudMixin {
     @Overwrite
     public void render(DrawContext context) {
         if (!this.bossBars.isEmpty()) {
-            Profiler profiler = Profilers.get();
-            profiler.push("bossHealth");
+            this.client.getProfiler().push("bossHealth");
             int i = context.getScaledWindowWidth();
             int j = 12;
 
@@ -79,7 +76,7 @@ public class BossBarHudMixin {
                 }
             }
 
-            profiler.pop();
+            this.client.getProfiler().pop();
         }
     }
 
